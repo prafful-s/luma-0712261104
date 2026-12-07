@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/praffuls/dsn-cache-check-20261207-1635-a/language-masters/en:/",
+    "/content/praffuls/dsn-cache-check-20261207-1635-a/language-masters/en/:/en/",
+    "/content/praffuls/dsn-cache-check-20261207-1635-a/configuration:/.helix/config.json",
+    "/content/praffuls/dsn-cache-check-20261207-1635-a/metadata:/metadata.json",
+    "/content/praffuls/dsn-cache-check-20261207-1635-a/redirects:/redirects.json",
+    "/content/praffuls/dsn-cache-check-20261207-1635-a/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/praffuls/dsn-cache-check-20261207-1635-a/",
+    "/content/dam/praffuls/dsn-cache-check-20261207-1635-a/"
   ]
 }
